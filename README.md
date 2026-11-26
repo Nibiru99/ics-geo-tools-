@@ -3,7 +3,7 @@
 Executable, evidence-bounded utilities for the Infinity Counting Sphere (ICS),
 GEO X, and geometry-addressed symbolic-memory research program.
 
-This repository is the public execution lane for selected experiments. It is not
+This private repository contains runnable packages for selected experiments. It is not
 the raw project archive and it does not mirror the private Obsidian vault.
 
 ## Repository Contract
@@ -99,7 +99,7 @@ The ICS Research Tool / ICS-GEO Tools and **[ICS Research Studio](https://github
 
 This Tool remains freely available under its recorded licenses: Apache-2.0 for the software, with separately allocated research material. Apache-2.0 permits commercial use; a paid Studio subscription is not required to use this Tool under its license.
 
-The Studio is the separately developed research workbench for ongoing geometry, numerical experimentation and visualization work. Its public page provides evidence links and [company/research access information](https://github.com/Nibiru99/ics-research-studio/blob/main/LICENSING.md). Studio demonstrations and licensing enquiries: [darklightblackwing@gmail.com](mailto:darklightblackwing@gmail.com?subject=ICS%20Research%20Studio%20enquiry).
+The Studio is the separately developed research workbench for ongoing geometry, numerical experimentation and visualization work. [Public Studio documentation](https://doi.org/10.5281/zenodo.23299876) is on Zenodo. The separate [Studio licensing notes](https://github.com/Nibiru99/ics-research-studio/blob/main/LICENSING.md) require repository access. Studio demonstrations and licensing enquiries: [darklightblackwing@gmail.com](mailto:darklightblackwing@gmail.com?subject=ICS%20Research%20Studio%20enquiry).
 
 Availability and differences are defined by the actual documented edition and deliverable. This link does not change the Tool's license, promise feature parity, or publish Studio source.
 
