@@ -2,7 +2,7 @@
 
 All notable changes to the ICS / GEO Tools research software are recorded here.
 
-## [0.2.0] — Unreleased
+## [0.2.0] — 2026-10-02
 
 ### Added
 
